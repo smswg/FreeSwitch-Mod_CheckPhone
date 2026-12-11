@@ -13,6 +13,7 @@ mod_check_phone.so是模块主程序，该模块需要授权，授权价格1万�
 
 ## `Mod_CheckPhone模块使用教程`
 1.首先下载mod_check_phone.so文件到FreeSwitch运行目录,正常目录是/usr/local/freeswitch/mod/。
+
 2.复制check_phone.xml文件到/usr/local/freeswitch/conf/autoload_configs/目录下，并修改相关参数。
 
 ```

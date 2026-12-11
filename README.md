@@ -28,7 +28,10 @@ mod_check_phone.so是模块主程序，该模块需要授权，授权价格1万�
 </configuration>
 ```
 
-3.修改/usr/local/freeswitch/conf/autoload_configs/modules.conf.xml 增加一行<load module="mod_check_phone"/>,重启fs系统生效模块。
+3.修改/usr/local/freeswitch/conf/autoload_configs/modules.conf.xml 
+```
+增加一行<load module="mod_check_phone"/>,重启fs系统生效模块。
+```
 
 4.模块使用命令如下:
 
